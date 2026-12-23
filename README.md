@@ -10,6 +10,9 @@ the same capability, read-only: list forms, inspect questions, search and
 summarize submissions. **GET requests only — nothing can be created, edited
 or deleted, and your API key never leaves your machine.**
 
+*14 passing tests, MIT licensed. A founding-pilot offer to make this
+Fillout's official server is at the [bottom](#from-demo-to-official-the-roadmap).*
+
 ## See it run (30 seconds, no account)
 
 ```bash
@@ -44,7 +47,7 @@ Submission sub-003 at 2026-12-22T09:40:00.000Z
 - How would you rate us?: 5
 - What should we improve?: CSV export would save us an hour a week.
 - Email: cy@example.com
-...
+... (one more matching submission in the full output)
 ```
 
 ## Tools
@@ -144,11 +147,13 @@ Add to `.cursor/mcp.json` with the same shape as above.
 system; scope and timeline are agreed with the Fillout team before work
 starts — no promises the API can't keep.
 
-**Founding pilot — $590 fixed, 7 days.** For the first few SaaS teams: the
-official read-only server (stdio package), Registry/Smithery listing, setup
-docs for Claude/Cursor/ChatGPT, acceptance checklist agreed up front, paid
-50% on start / 50% only after the checklist passes. Three months of
-maintenance included, then $99/month. The hosted OAuth version is a second
+**Founding pilot — $590 fixed, 7 days, no hourly billing.** For the first
+few SaaS teams: this demo hardened into a production-ready read-only server
+(stdio package) that Fillout can ship under its own name, Registry/Smithery
+listing, setup docs for Claude and Cursor, and an acceptance checklist agreed
+up front — paid 50% on start, 50% only after the checklist passes. Three
+months of maintenance included, then $99/month, cancel anytime. The hosted
+OAuth version (which is also what ChatGPT connectors require) is a second
 phase, quoted fixed after a short scoping call (typically ~$1,490).
 
 ## Development
